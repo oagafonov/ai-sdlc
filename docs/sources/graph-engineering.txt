@@ -1,0 +1,16 @@
+Фрагмент из обсуждения. Автор, дата публикации и ссылка на запись не указаны.
+Это текст сообщения о докладе. Полная запись не проверялась.
+
+"Most people still spend their day prompting agents one by one
+
+I don't prompt mine anymore. I build graphs and loops, and they build the agent for me. In 3-6 months, everyone will be doing graph engineering for their agent systems"
+
+In a 10-minute talk, he shows where agentic engineering is headed
+
+Opus 5.6 → Agents → Loops → Graphs → Agents That Build Agents
+
+A loop lets the agent keep working and fix its own mistakes until the task is done
+
+A graph ties those loops together so the system can design and run new agents without you
+
+Most people are still tweaking prompts for a job that's about to disappear
